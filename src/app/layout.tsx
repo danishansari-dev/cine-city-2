@@ -8,27 +8,29 @@ import "./globals.css";
 export const metadata: Metadata = {
   metadataBase: new URL(
     process.env.NEXT_PUBLIC_BASE_URL ??
-      (process.env.VERCEL_URL
-        ? `https://${process.env.VERCEL_URL}`
-        : "http://localhost:3000")
+    (process.env.VERCEL_URL
+      ? `https://${process.env.VERCEL_URL}`
+      : "http://localhost:3000")
   ),
-  title: "Git City - Your GitHub as a 3D City",
+  title: "CineCity - Explore Cinema as a 3D City",
   description:
-    "Explore GitHub users as buildings in a 3D pixel art city. Fly through the city and discover developers.",
+    "Explore the history of cinema as a 3D city. Every movie is a building, every genre a district. Discover films through an immersive architectural journey.",
   keywords: [
-    "github",
+    "movies",
+    "cinema",
     "3d city",
-    "developer profile",
-    "contributions",
+    "film discovery",
+    "movie database",
     "pixel art",
-    "open source",
-    "git visualization",
+    "imdb",
+    "tmdb",
+    "film visualization",
   ],
   openGraph: {
-    title: "Git City - Your GitHub as a 3D City",
+    title: "CineCity - Explore Cinema as a 3D City",
     description:
-      "Explore GitHub users as buildings in a 3D pixel art city. Fly through the city and discover developers.",
-    siteName: "Git City",
+      "Explore the history of cinema as a 3D city. Every movie is a building, every genre a district.",
+    siteName: "CineCity",
     type: "website",
     locale: "en_US",
   },
@@ -53,11 +55,11 @@ const BASE_URL =
 const jsonLd = {
   "@context": "https://schema.org",
   "@type": "WebApplication",
-  name: "Git City",
+  name: "CineCity",
   description:
-    "Your GitHub profile as a 3D pixel art building in an interactive city",
+    "Explore the history of cinema as a 3D city where every movie is a building",
   url: BASE_URL,
-  applicationCategory: "DeveloperApplication",
+  applicationCategory: "EntertainmentApplication",
   operatingSystem: "Web",
   author: {
     "@type": "Person",

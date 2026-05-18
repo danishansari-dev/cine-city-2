@@ -1,21 +1,23 @@
 {
-  "name": "git-city",
+  "name": "cinecity",
   "version": "0.1.0",
   "private": true,
-  "description": "Your GitHub profile as a 3D pixel art building in an interactive city",
-  "homepage": "https://thegitcity.com",
+  "description": "Your taste builds a city - A 3D explorable movie city where every film becomes a building",
+  "homepage": "https://cinecity.app",
   "repository": {
     "type": "git",
-    "url": "https://github.com/srizzon/git-city"
+    "url": "https://github.com/yourusername/cinecity"
   },
-  "author": "Samuel Rizzon",
+  "author": "Danish (forked from Git City by Samuel Rizzon)",
   "license": "AGPL-3.0",
   "keywords": [
-    "github",
+    "movies",
     "3d",
     "visualization",
     "three-js",
-    "pixel-art",
+    "cinema",
+    "tmdb",
+    "imdb",
     "react",
     "nextjs"
   ],
@@ -25,7 +27,12 @@
     "start": "next start",
     "lint": "eslint",
     "format": "prettier --write .",
-    "format:check": "prettier --check ."
+    "format:check": "prettier --check .",
+    "ingest:imdb": "tsx scripts/ingest-imdb.ts",
+    "enrich:tmdb": "tsx scripts/enrich-tmdb.ts",
+    "generate:layouts": "tsx scripts/generate-layouts.ts",
+    "seed:achievements": "tsx scripts/seed-achievements.ts",
+    "seed:districts": "tsx scripts/seed-districts.ts"
   },
   "dependencies": {
     "@react-three/drei": "^10.7.7",
@@ -79,6 +86,7 @@
     "eslint-config-prettier": "^10.1.8",
     "prettier": "^3.8.1",
     "tailwindcss": "^4",
+    "tsx": "^4.22.2",
     "typescript": "^5"
   }
 }
